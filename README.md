@@ -1,52 +1,84 @@
-<h1 align="center">Hi 👋, I'm Baptiste Gosselin - BaptGosse</h1>
+# Salut, moi c'est Baptiste 👋
 
-# 💫 À propos de moi / About Me:
-[🇫🇷] Je suis un développeur français passionné. Mon objectif est d'aider des projets très prometteurs et d'apporter à mon humble échelle une contribution au monde du développement, qui j'espère pourra aider plus d'un.
-<br>[🇺🇸] I am a passionate French developer. My goal is to help very promising projects and to bring on my humble scale a contribution to the world of development, which I hope can help more than one.
+*[Read this in English](#hi-im-baptiste)*
 
-# 🏫 Mes études / My studies
-[🇫🇷] Je dispose d'un Baccalauréat Général admis avec Mention Bien. Maintenant, je suis en première année de BUT Informatique à l'IUT d'Ifs.
-<br>[🇺🇸] I have a General Baccalaureate admitted with Honors. Now, I am in the first year of BUT Computer Science at the IUT of Ifs.
+Je suis en 3ᵉ année de BUT informatique à Ifs, près de Caen, et en alternance chez Deepthought Solutions. Mon truc, c'est l'infrastructure, et de plus en plus les logiciels qui parlent directement au matériel. En ce moment, j'écris surtout du **Rust**, du **Go** et du **TypeScript**.
 
-# ⌨️ Mes projets en cours / My current projects
+Je préside aussi [UnxWares](https://www.unxwares.com), une entreprise normande qui veut proposer une alternative française aux géants du cloud. On a notre propre réseau, l'AS218888. Pendant mon stage, j'ai conçu la plateforme Kubernetes de Traktion, et j'y suis resté bénévole.
 
-🔭[🇫🇷] Je travaille actuellement sur un projet collaboratif appelé VFF Project : VFF - Voies Ferrées de France - Lien invalide : https://www.vff-project.fr/
-<br>🔭[🇺🇸] I’m currently working on a collaborative project called VFF Project : VFF - Railways of France - Unavailable link : https://www.vff-project.us/
+Le reste du temps, je suis au théâtre, sur scène ou en régie, et je dessine un peu.
 
-<br>🌱[🇫🇷] J'apprends actuellement le C++, C#, C et le Java (avec Java FX)
-<br>🌱[🇺🇸] I’m currently learning C++, C#, C and Java (with Java FX)
+## En ce moment : OpenStentor
 
-<br>💬[🇫🇷] Posez-moi toutes vos questions, j'essaierai d'y répondre du mieux que je peux
-<br>💬[🇺🇸] Ask me about whatever you want, I will try to answer them as best I can
+<a href="https://openstentor.baptgosse.eu">
+  <img src="https://raw.githubusercontent.com/BaptGosse/OpenStentor/main/assets/screenshots/dark/console.png" alt="OpenStentor affiche la RØDECaster Pro II vue de dessus, avec ses faders, ses pads et ses niveaux">
+</a>
 
+J'ai une RØDECaster Pro II et je suis sous Linux, où RØDE ne propose pas d'application. Alors j'ai lancé [OpenStentor](https://github.com/BaptGosse/OpenStentor) : la console s'affiche en direct sur l'ordinateur, on la règle de là, et ses pads peuvent piloter OBS. C'est libre, en Rust. Je veux en faire un mixeur à la Voicemeeter, multiplateforme, qui connaît vraiment votre matériel, puis l'ouvrir à d'autres consoles.
 
-# 🌐 Réseaux sociaux / Socials :
+## Mes autres projets
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/baptgosse_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/baptgosse) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/BaptGosse_) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/BaptGosse) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@baptgosse_) 
+Beaucoup partent de la même frustration : avoir du bon matériel et ne pas pouvoir s'en servir comme on veut.
 
-# 💻 Les technologies que j'apprend / Tech Stack:
+| Projet | À quoi ça sert |
+| --- | --- |
+| [ha-haier-hon-kzw](https://github.com/BaptGosse/ha-haier-hon-kzw) | Thermor a arrêté l'appli de ses pompes à chaleur Nagano. Cette intégration Home Assistant les remet en route, en local et sans cloud. |
+| [ESPShade](https://github.com/BaptGosse/ESPShade) | Motoriser un volet roulant à manivelle avec un ESP32. En cours. |
+| [ha-laptop-power](https://github.com/BaptGosse/ha-laptop-power) | Faire tourner Home Assistant sur un ordinateur portable, qui redémarre seul après une longue coupure de courant. |
+| [Platine](https://github.com/BaptGosse/Platine) | Coller un lien, récupérer un MP3 propre avec son titre et sa pochette. |
+| [VFF](https://github.com/UnxWares/VFF-Project) | Voies Ferrées de France : l'encyclopédie collaborative du rail français, avec la carte du réseau de 1830 à aujourd'hui. |
+| [linux-packages](https://github.com/BaptGosse/linux-packages) et [helm](https://github.com/BaptGosse/helm) | Mes dépôts de paquets Linux signés et mes charts Helm. |
 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![AdonisJS](https://img.shields.io/badge/adonisjs-%23220052.svg?style=for-the-badge&logo=adonisjs&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+Quand un projet que j'utilise a un défaut, j'essaie de le corriger chez lui : j'ai par exemple proposé à [InputPlumber](https://github.com/ShadowBlip/InputPlumber/pulls?q=author%3ABaptGosse) des correctifs pour la DualSense en Bluetooth sous Linux.
 
-# 📊 Statistiques GitHub / GitHub Stats:
+## Ce que j'utilise
 
-![](https://github-readme-stats.vercel.app/api?username=BaptGosse&theme=one_dark_pro&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=BaptGosse&theme=one_dark_pro&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=BaptGosse&theme=one_dark_pro&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![Rust](https://img.shields.io/badge/Rust-5b3fd6?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/Go-5b3fd6?style=for-the-badge&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-5b3fd6?style=for-the-badge&logo=typescript&logoColor=white)
 
-# ✍️ Citations de développeurs célèbres / Quotes from famous developers :
+![Svelte](https://img.shields.io/badge/Svelte-3d3a4b?style=for-the-badge&logo=svelte&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-3d3a4b?style=for-the-badge&logo=laravel&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3d3a4b?style=for-the-badge&logo=postgresql&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-3d3a4b?style=for-the-badge&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-3d3a4b?style=for-the-badge&logo=helm&logoColor=white) ![Podman](https://img.shields.io/badge/Podman-3d3a4b?style=for-the-badge&logo=podman&logoColor=white) ![Fedora](https://img.shields.io/badge/Fedora-3d3a4b?style=for-the-badge&logo=fedora&logoColor=white) ![Debian](https://img.shields.io/badge/Debian-3d3a4b?style=for-the-badge&logo=debian&logoColor=white)
 
-📜[🇫🇷] Ma préférée : Parler ne vaut rien. Montre moi le code - Linus Torvalds - Créateur de Git et de Linux - 25/04/2000
-<br>📜[🇺🇸] My favorite : Talk is cheap. Show me the code - Linus Torvalds - Creator of Git and Linux - 04/25/2000
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BaptGosse&layout=compact&langs_count=6&disable_animations=true&hide_border=true&bg_color=00000000&title_color=b79cff&text_color=d6d3e0">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BaptGosse&layout=compact&langs_count=6&disable_animations=true&hide_border=true&bg_color=00000000&title_color=5b3fd6&text_color=3d3a4b" alt="Les langages les plus présents dans mes dépôts publics">
+</picture>
 
-<br>🎲 Une aléatoire / One random :
-<br><br>![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Me trouver
 
-# 🔝 Les repos auxquels j'ai le plus contribué / Top contributed repo
+[LinkedIn](https://linkedin.com/in/baptgosse), [Twitch](https://twitch.tv/BaptGosse_), [YouTube](https://youtube.com/@baptgosse_), [Instagram](https://instagram.com/baptgosse_), [X](https://x.com/BaptGosse)
 
-![](https://github-contributor-stats.vercel.app/api?username=BaptGosse&limit=5&theme=onedark&combine_all_yearly_contributions=true)
+Une question sur un projet, ou envie de parler théâtre ? Écrivez-moi, je réponds. Et si un de mes projets vous sert, vous pouvez [m'offrir un café](https://buymeacoffee.com/baptgosse_) ou me soutenir sur [Patreon](https://patreon.com/BaptGosse_).
 
-# 💰 Vous pouvez m'aider en donant / You can help me by Donating
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/baptgosse_) [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/BaptGosse_) 
+> Talk is cheap. Show me the code.
+>
+> Linus Torvalds, 25 août 2000
 
-# Merci ❤️
+---
+
+# Hi, I'm Baptiste
+
+I'm in the third year of a computer science degree (BUT) in Ifs, near Caen in France, and an apprentice at Deepthought Solutions. Infrastructure is my thing, and more and more the software that talks straight to hardware. These days I mostly write **Rust**, **Go** and **TypeScript**.
+
+I also run [UnxWares](https://www.unxwares.com), a company from Normandy that wants to offer a French alternative to the cloud giants. We have our own network, AS218888. During my internship I designed Traktion's Kubernetes platform, and I stayed on as a volunteer.
+
+The rest of the time I'm at the theater, on stage or in the booth, and I draw a little.
+
+## Right now: OpenStentor
+
+I own a RØDECaster Pro II and I run Linux, where RØDE has no app. So I started [OpenStentor](https://github.com/BaptGosse/OpenStentor): the console shows up live on the computer, you set it from there, and its pads can run OBS. It's free software, in Rust. I want it to become a cross-platform mixer in the spirit of Voicemeeter that really knows your hardware, then to open it to other consoles.
+
+## My other projects
+
+Many of them start from the same frustration: owning good hardware and not being able to use it the way you want.
+
+| Project | What it's for |
+| --- | --- |
+| [ha-haier-hon-kzw](https://github.com/BaptGosse/ha-haier-hon-kzw) | Thermor shut down the app of its Nagano heat pumps. This Home Assistant integration brings them back, locally and without a cloud. |
+| [ESPShade](https://github.com/BaptGosse/ESPShade) | Motorizing a crank roller shutter with an ESP32. Work in progress. |
+| [ha-laptop-power](https://github.com/BaptGosse/ha-laptop-power) | Running Home Assistant on a laptop that starts again by itself after a long power cut. |
+| [Platine](https://github.com/BaptGosse/Platine) | Paste a link, get a clean MP3 with its title and cover. |
+| [VFF](https://github.com/UnxWares/VFF-Project) | The collaborative encyclopedia of French railways, with a map of the network from 1830 to today. |
+| [linux-packages](https://github.com/BaptGosse/linux-packages) and [helm](https://github.com/BaptGosse/helm) | My signed Linux package repositories and my Helm charts. |
+
+When a project I use has a flaw, I try to fix it upstream: I have sent [InputPlumber](https://github.com/ShadowBlip/InputPlumber/pulls?q=author%3ABaptGosse) fixes for the DualSense over Bluetooth on Linux, for example.
+
+A question about a project, or you'd like to talk theater? Write to me, I answer.
